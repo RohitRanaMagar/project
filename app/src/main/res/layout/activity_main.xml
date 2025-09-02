@@ -41,6 +41,16 @@
         android:layout_marginBottom="24dp" />
 
     <Button
+        android:id="@+id/singlePlayerBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📖 Story Adventure"
+        android:background="@drawable/pirate_button_bg"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+
+    <Button
         android:id="@+id/startGameBtn"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

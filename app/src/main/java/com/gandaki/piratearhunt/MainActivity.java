@@ -17,7 +17,7 @@ import com.gandaki.piratearhunt.managers.MultiplayerManager;
 public class MainActivity extends AppCompatActivity {
     private static final int PERMISSION_REQUEST_CODE = 100;
     private EditText playerNameEdit;
-    private Button startGameBtn, joinGameBtn, mapBtn;
+    private Button startGameBtn, joinGameBtn, mapBtn, singlePlayerBtn;
     private MultiplayerManager multiplayerManager;
 
     @Override
@@ -54,12 +54,14 @@ public class MainActivity extends AppCompatActivity {
         startGameBtn = findViewById(R.id.startGameBtn);
         joinGameBtn = findViewById(R.id.joinGameBtn);
         mapBtn = findViewById(R.id.mapBtn);
+        singlePlayerBtn = findViewById(R.id.singlePlayerBtn);
         Button tutorialBtn = findViewById(R.id.tutorialBtn);
         
         tutorialBtn.setOnClickListener(v -> openTutorial());
     }
 
     private void setupClickListeners() {
+        singlePlayerBtn.setOnClickListener(v -> startSinglePlayer());
         startGameBtn.setOnClickListener(v -> startNewGame());
         joinGameBtn.setOnClickListener(v -> joinExistingGame());
         mapBtn.setOnClickListener(v -> openMap());
@@ -115,6 +117,23 @@ public class MainActivity extends AppCompatActivity {
 
     private void openMap() {
         startActivity(new Intent(this, GandakiMapActivity.class));
+    }
+
+    private void startSinglePlayer() {
+        String playerName = playerNameEdit.getText().toString().trim();
+        if (playerName.isEmpty()) {
+            Toast.makeText(this, "Enter your pirate name!", Toast.LENGTH_SHORT).show();
+            return;
+        }
+        
+        // Save player name for single player mode
+        getSharedPreferences("single_player_data", MODE_PRIVATE)
+            .edit()
+            .putString("player_name", playerName)
+            .apply();
+        
+        Intent intent = new Intent(this, SinglePlayerActivity.class);
+        startActivity(intent);
     }
 
     private void openTutorial() {

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/pirate_button_bg"
+    android:layout_margin="4dp"
+    android:padding="12dp"
+    android:elevation="2dp">
+
+    <!-- Position and Rank -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:minWidth="60dp">
+
+        <TextView
+            android:id="@+id/position_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🏴‍☠️ #1"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#8B4513"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+    <!-- Main Content -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="12dp">
+
+        <!-- Username and Score -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/username_text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Pirate Username"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#654321"
+                android:maxLines="1"
+                android:ellipsize="end" />
+
+            <TextView
+                android:id="@+id/score_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1000"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#D2691E"
+                android:layout_marginStart="8dp" />
+
+        </LinearLayout>
+
+        <!-- Pirate Rank -->
+        <TextView
+            android:id="@+id/pirate_rank_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚔️ Captain"
+            android:textSize="12sp"
+            android:textColor="#8B4513"
+            android:layout_marginTop="2dp" />
+
+        <!-- Stats Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:id="@+id/treasures_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💰 5"
+                android:textSize="12sp"
+                android:textColor="#8B4513"
+                android:layout_marginEnd="12dp" />
+
+            <TextView
+                android:id="@+id/missions_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚔️ 3"
+                android:textSize="12sp"
+                android:textColor="#8B4513"
+                android:layout_marginEnd="12dp" />
+
+        </LinearLayout>
+
+        <!-- Team and Last Active -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:id="@+id/team_text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🏴‍☠️ Team Name"
+                android:textSize="11sp"
+                android:textColor="#8B4513"
+                android:maxLines="1"
+                android:ellipsize="end" />
+
+            <TextView
+                android:id="@+id/last_active_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Last seen: Today"
+                android:textSize="10sp"
+                android:textColor="#A0522D"
+                android:layout_marginStart="8dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
