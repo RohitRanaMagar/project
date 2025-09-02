@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    
+    <!-- Pirate flag -->
+    <rect
+        android:fillColor="@color/pirate_dark"
+        android:width="100"
+        android:height="60"
+        android:x="50"
+        android:y="40" />
+    
+    <!-- Skull and crossbones -->
+    <circle
+        android:fillColor="@android:color/white"
+        cx="100"
+        cy="60"
+        r="15" />
+    
+    <!-- Eye sockets -->
+    <circle
+        android:fillColor="@color/pirate_dark"
+        cx="95"
+        cy="55"
+        r="3" />
+    
+    <circle
+        android:fillColor="@color/pirate_dark"
+        cx="105"
+        cy="55"
+        r="3" />
+    
+    <!-- Crossbones -->
+    <path
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="4"
+        android:pathData="M85,80 L115,80" />
+    
+    <path
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="4"
+        android:pathData="M100,70 L100,90" />
+    
+    <!-- Anchor -->
+    <path
+        android:fillColor="@color/pirate_gold"
+        android:pathData="M170,110 L170,130 M160,120 L180,120 M165,125 L175,125" />
+    
+</vector>

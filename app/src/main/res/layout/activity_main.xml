@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/pirate_background"
+    android:gravity="center">
+
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="150dp"
+        android:src="@drawable/pirate_logo"
+        android:layout_marginBottom="32dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="One Piece AR Treasure Hunt"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/pirate_gold"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gandaki University Edition"
+        android:textSize="16sp"
+        android:textColor="@color/pirate_brown"
+        android:layout_marginBottom="32dp" />
+
+    <EditText
+        android:id="@+id/playerNameEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter your pirate name"
+        android:background="@drawable/pirate_edittext_bg"
+        android:padding="12dp"
+        android:textColor="@color/pirate_dark"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/startGameBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start New Adventure"
+        android:background="@drawable/pirate_button_bg"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/joinGameBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Join Crew"
+        android:background="@drawable/pirate_button_secondary_bg"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/mapBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Treasure Map"
+        android:background="@drawable/pirate_button_tertiary_bg"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/tutorialBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🎓 How to Play"
+        android:background="@drawable/pirate_button_secondary_bg"
+        android:textColor="@android:color/white"
+        android:textStyle="bold" />
+
+</LinearLayout>

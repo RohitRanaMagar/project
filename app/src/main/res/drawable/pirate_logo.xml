@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    
+    <!-- Treasure chest -->
+    <path
+        android:fillColor="@color/pirate_brown"
+        android:pathData="M50,60 L150,60 L150,120 L50,120 Z" />
+    
+    <!-- Chest lid -->
+    <path
+        android:fillColor="@color/pirate_gold"
+        android:pathData="M50,60 L150,60 L150,80 L50,80 Z" />
+    
+    <!-- Lock -->
+    <circle
+        android:fillColor="@color/pirate_gold"
+        cx="100"
+        cy="90"
+        r="8" />
+    
+    <!-- Skull and crossbones -->
+    <circle
+        android:fillColor="@color/white"
+        cx="100"
+        cy="35"
+        r="15" />
+    
+    <path
+        android:fillColor="@color/pirate_dark"
+        android:pathData="M95,30 L105,30 L105,40 L95,40 Z" />
+    
+</vector>

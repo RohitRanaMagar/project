@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    
+    <!-- Phone screen -->
+    <rect
+        android:fillColor="@color/pirate_dark"
+        android:width="120"
+        android:height="80"
+        android:x="40"
+        android:y="35"
+        android:rx="8" />
+    
+    <!-- AR treasure chest -->
+    <rect
+        android:fillColor="@color/pirate_gold"
+        android:width="30"
+        android:height="20"
+        android:x="85"
+        android:y="65" />
+    
+    <!-- AR indicators -->
+    <circle
+        android:strokeColor="@color/pirate_gold"
+        android:strokeWidth="2"
+        cx="70"
+        cy="55"
+        r="5" />
+    
+    <circle
+        android:strokeColor="@color/pirate_gold"
+        android:strokeWidth="2"
+        cx="130"
+        cy="85"
+        r="5" />
+    
+    <!-- Tap gesture -->
+    <circle
+        android:fillColor="@android:color/white"
+        cx="100"
+        cy="75"
+        r="8"
+        android:alpha="0.7" />
+    
+</vector>

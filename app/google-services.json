@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "451269317535",
+    "firebase_url": "https://guhunt-a029c-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "guhunt-a029c",
+    "storage_bucket": "guhunt-a029c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:451269317535:android:541fc4c8f14702b801e3aa",
+        "android_client_info": {
+          "package_name": "com.gandaki.piratearhunt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMixKpItqexp7289g3FHk6Z9DUMsW3xGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

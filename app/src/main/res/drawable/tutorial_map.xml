@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    
+    <!-- Map background -->
+    <rect
+        android:fillColor="#FFEECC"
+        android:width="180"
+        android:height="130"
+        android:x="10"
+        android:y="10" />
+    
+    <!-- Buildings -->
+    <rect
+        android:fillColor="@color/pirate_red"
+        android:width="15"
+        android:height="15"
+        android:x="40"
+        android:y="40" />
+    
+    <rect
+        android:fillColor="@color/pirate_blue"
+        android:width="15"
+        android:height="15"
+        android:x="80"
+        android:y="50" />
+    
+    <rect
+        android:fillColor="@color/pirate_brown"
+        android:width="15"
+        android:height="15"
+        android:x="120"
+        android:y="60" />
+    
+    <!-- Compass -->
+    <circle
+        android:strokeColor="@color/pirate_gold"
+        android:strokeWidth="2"
+        cx="160"
+        cy="40"
+        r="15" />
+    
+    <path
+        android:fillColor="@color/pirate_red"
+        android:pathData="M160,30 L165,40 L160,35 L155,40 Z" />
+    
+</vector>

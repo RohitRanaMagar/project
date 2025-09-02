@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    
+    <!-- Two pirates -->
+    <circle
+        android:fillColor="@color/pirate_brown"
+        cx="70"
+        cy="60"
+        r="20" />
+    
+    <circle
+        android:fillColor="@color/pirate_brown"
+        cx="130"
+        cy="60"
+        r="20" />
+    
+    <!-- Connection line -->
+    <path
+        android:strokeColor="@color/pirate_gold"
+        android:strokeWidth="3"
+        android:pathData="M90,60 L110,60" />
+    
+    <!-- Sync arrows -->
+    <path
+        android:fillColor="@color/pirate_gold"
+        android:pathData="M95,55 L105,60 L95,65 Z" />
+    
+    <path
+        android:fillColor="@color/pirate_gold"
+        android:pathData="M105,55 L95,60 L105,65 Z" />
+    
+</vector>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    
+    <!-- Weather cloud -->
+    <circle
+        android:fillColor="#CCCCCC"
+        cx="60"
+        cy="50"
+        r="20" />
+    
+    <circle
+        android:fillColor="#CCCCCC"
+        cx="80"
+        cy="50"
+        r="15" />
+    
+    <!-- Rain drops -->
+    <path
+        android:strokeColor="@color/pirate_blue"
+        android:strokeWidth="2"
+        android:pathData="M55,70 L55,80" />
+    
+    <path
+        android:strokeColor="@color/pirate_blue"
+        android:strokeWidth="2"
+        android:pathData="M70,75 L70,85" />
+    
+    <!-- Chat bubble -->
+    <rect
+        android:fillColor="@color/pirate_gold"
+        android:width="60"
+        android:height="30"
+        android:x="120"
+        android:y="60"
+        android:rx="15" />
+    
+    <!-- Chat text lines -->
+    <path
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="2"
+        android:pathData="M130,70 L170,70" />
+    
+    <path
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="2"
+        android:pathData="M130,80 L160,80" />
+    
+</vector>

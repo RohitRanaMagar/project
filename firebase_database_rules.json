@@ -1,0 +1,65 @@
+{
+  "rules": {
+    "sessions": {
+      "$sessionId": {
+        ".read": true,
+        ".write": true,
+        ".validate": "newData.hasChildren(['host', 'status', 'created', 'players'])",
+        "host": {
+          ".validate": "newData.isString() && newData.val().length > 0"
+        },
+        "status": {
+          ".validate": "newData.isString() && (newData.val() == 'waiting' || newData.val() == 'active' || newData.val() == 'completed')"
+        },
+        "created": {
+          ".validate": "newData.isNumber()"
+        },
+        "players": {
+          "$playerId": {
+            ".validate": "newData.hasChildren(['name', 'treasures', 'lat', 'lng'])",
+            "name": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 20"
+            },
+            "treasures": {
+              ".validate": "newData.isNumber() && newData.val() >= 0"
+            },
+            "lat": {
+              ".validate": "newData.isNumber() && newData.val() >= -90 && newData.val() <= 90"
+            },
+            "lng": {
+              ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+            },
+            "timestamp": {
+              ".validate": "newData.isNumber()"
+            }
+          }
+        },
+        "chat": {
+          "$messageId": {
+            ".validate": "newData.hasChildren(['sender', 'message', 'timestamp'])",
+            "sender": {
+              ".validate": "newData.isString() && newData.val().length > 0"
+            },
+            "message": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 500"
+            },
+            "timestamp": {
+              ".validate": "newData.isNumber()"
+            }
+          }
+        },
+        "collectedTreasures": {
+          "$treasureId": {
+            ".validate": "newData.hasChildren(['collectedBy', 'timestamp'])",
+            "collectedBy": {
+              ".validate": "newData.isString() && newData.val().length > 0"
+            },
+            "timestamp": {
+              ".validate": "newData.isNumber()"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    
+    <!-- Pirate ship -->
+    <path
+        android:fillColor="@color/pirate_brown"
+        android:pathData="M50,80 L150,80 L140,120 L60,120 Z" />
+    
+    <!-- Sail -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M100,30 L100,80 L130,80 L130,40 Z" />
+    
+    <!-- Flag -->
+    <path
+        android:fillColor="@color/pirate_red"
+        android:pathData="M100,30 L100,50 L130,40 Z" />
+    
+    <!-- Skull -->
+    <circle
+        android:fillColor="@android:color/white"
+        cx="115"
+        cy="40"
+        r="8" />
+    
+    <!-- Treasure chest -->
+    <path
+        android:fillColor="@color/pirate_gold"
+        android:pathData="M160,90 L190,90 L190,110 L160,110 Z" />
+    
+</vector>

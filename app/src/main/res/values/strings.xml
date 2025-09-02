@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Pirate AR Hunt</string>
+    <string name="welcome_message">Welcome to the One Piece AR Treasure Hunt!</string>
+    <string name="enter_name">Enter your pirate name</string>
+    <string name="start_adventure">Start New Adventure</string>
+    <string name="join_crew">Join Crew</string>
+    <string name="treasure_map">View Treasure Map</string>
+    <string name="chat">Chat</string>
+    <string name="map">Map</string>
+    <string name="treasures_collected">Treasures: %d</string>
+    <string name="mission_activated">Mission activated: %s</string>
+    <string name="treasure_collected">Treasure collected! Arrr!</string>
+    <string name="weather_bonus">Weather bonus activated!</string>
+    <string name="mission_completed">Mission completed! Well done, pirate!</string>
+</resources>
