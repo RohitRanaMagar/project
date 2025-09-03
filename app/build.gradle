@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace 'com.gandaki.piratearhunt'
-    compileSdk 34
+    compileSdk 33
 
     defaultConfig {
         applicationId "com.gandaki.piratearhunt"
         minSdk 24
-        targetSdk 34
+        targetSdk 33
         versionCode 1
         versionName "1.0"
     }
@@ -29,17 +29,17 @@ android {
 
 dependencies {
     implementation 'androidx.appcompat:appcompat:1.6.1'
-    implementation 'com.google.android.material:material:1.10.0'
+    implementation 'com.google.android.material:material:1.9.0'
     implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
     
     // ARCore
-    implementation 'com.google.ar:core:1.40.0'
+    implementation 'com.google.ar:core:1.38.0'
     implementation 'com.google.ar.sceneform:core:1.17.1'
     
     // Firebase
-    implementation 'com.google.firebase:firebase-database:20.3.0'
-    implementation 'com.google.firebase:firebase-auth:22.3.0'
-    implementation 'com.google.firebase:firebase-storage:20.3.0'
+    implementation 'com.google.firebase:firebase-database:20.2.2'
+    implementation 'com.google.firebase:firebase-auth:22.1.0'
+    implementation 'com.google.firebase:firebase-storage:20.2.1'
     
     // Maps
     implementation 'org.osmdroid:osmdroid-android:6.1.17'
@@ -48,9 +48,15 @@ dependencies {
     implementation 'com.google.android.gms:play-services-location:21.0.1'
     
     // HTTP
-    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.squareup.okhttp3:okhttp:4.11.0'
     implementation 'com.google.code.gson:gson:2.10.1'
     
-    // ViewPager2 for tutorial
+    // ViewPager2 for tutorial and leaderboard
     implementation 'androidx.viewpager2:viewpager2:1.0.0'
+    
+    // RecyclerView for leaderboards
+    implementation 'androidx.recyclerview:recyclerview:1.3.1'
+    
+    // CardView for leaderboard items
+    implementation 'androidx.cardview:cardview:1.0.0'
 }
